@@ -1,0 +1,10 @@
+{
+  "name": "AR Indoor Navigation",
+  "short_name": "ARNav",
+  "description": "AR navigation experience inside Telegram Mini App",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#000000",
+  "theme_color": "#00a86b"
+}
